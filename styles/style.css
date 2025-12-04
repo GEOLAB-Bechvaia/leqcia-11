@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contact {
+    display: flex;
+
+    padding: 0 100px;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contact > textarea {
+    flex: 2;
+    background-color: antiquewhite;
+    padding: 20px;
+    border: 2px solid black;
+    resize: none;
+}
+
+.helper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.helper > input {
+    margin-bottom: 20px;
+    height: 59px;
+}
+
+p::first-line {
+    color: aqua;
+    font-size: 20px;
+}
+
+p::first-letter {
+    font-size: 50px;
+}
+
+label:first-child {
+    font-size: 40px;
+    color: rgb(160, 211, 255);
+}
+
+label:last-child {
+    font-size: 20px;
+    color: rgb(221, 185, 255);
+}
